@@ -83,5 +83,5 @@ model RespostaQuiz {
   criadoEm    DateTime @default(now())
   usuario     Usuario  @relation(fields: [usuarioId], references: [id])
 
-  @@map("respostaQuiz)
+  @@map("respostaQuiz")
 }
